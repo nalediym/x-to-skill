@@ -6,14 +6,22 @@ Screenshot a tweet. Paste a blog URL. Describe a vague idea. **x-to-skill** dist
 
 ![demo](demo.gif)
 
+## Optional TweetClaw Evidence
+
+When the inspiration is an X/Twitter post, [TweetClaw](https://github.com/Xquik-dev/tweetclaw)
+can supply a public source packet before extraction: canonical URL, public text,
+author handle, visible metrics, related replies, capture time, and caveats. Use
+that packet as evidence only. **x-to-skill** still decides the artifact type and
+generates the skill, hook, rule, or agent config.
+
 ## Install
 
 ```bash
 # One-liner
-curl -fsSL https://raw.githubusercontent.com/naledi/x-to-skill/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/nalediym/x-to-skill/main/install.sh | bash
 
 # Or manually
-git clone https://github.com/naledi/x-to-skill.git ~/.local/share/x-to-skill
+git clone https://github.com/nalediym/x-to-skill.git ~/.local/share/x-to-skill
 ln -sf ~/.local/share/x-to-skill ~/.claude/skills/x-to-skill
 ```
 

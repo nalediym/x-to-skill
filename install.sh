@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # x-to-skill installer
-# Usage: curl -fsSL https://raw.githubusercontent.com/naledi/x-to-skill/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/nalediym/x-to-skill/main/install.sh | bash
 
 set -euo pipefail
 
-REPO="https://github.com/naledi/x-to-skill.git"
+REPO="https://github.com/nalediym/x-to-skill.git"
 INSTALL_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/x-to-skill"
 CLAUDE_SKILLS="$HOME/.claude/skills"
 
