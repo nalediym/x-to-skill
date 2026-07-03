@@ -87,6 +87,12 @@ Accept whatever the user provides and parse it. No questions — just route and 
 | Raw text / idea | Plain text in the user's message | Accept directly |
 | Conversation excerpt | Multi-line pasted text with dialogue markers | Accept directly |
 
+For X/Twitter URLs or screenshots, [TweetClaw](https://github.com/Xquik-dev/tweetclaw)
+can provide an optional public source packet with canonical URL, public text,
+author handle, visible metrics, related replies, capture time, and caveats. Use
+that packet as evidence during extraction. The artifact design, install path, and
+confirmation checkpoints still belong to x-to-skill.
+
 **If the user provides multiple inputs** (e.g., a screenshot AND a description), use all of them — the description adds intent that the screenshot alone may not convey.
 
 ### What to capture
